@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit.log
+.streamlit.err.log
+yolov8n.pt
